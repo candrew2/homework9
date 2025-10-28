@@ -1,0 +1,55 @@
+/* text alteration */
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: whitesmoke;
+  color: black;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* custom gradient */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, dodgerblue, deepskyblue);
+}
+
+/* smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* navar effects */
+.navbar-nav .nav-link:hover {
+  color: gold !important;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+/* hover effect of cards */
+.card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* responsive spacing */
+section {
+  scroll-margin-top: 100px;
+}
+
+/* footer */
+footer a:hover {
+  color: gold !important;
+}
+
+/* dark mode styles */
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+.dark-mode .card {
+  background-color: #1e1e1e;
+  color: white;
+}
